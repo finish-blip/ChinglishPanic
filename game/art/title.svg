@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 560" stroke="#101933" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="cream" x2="0.14" y2="1"><stop stop-color="white"/><stop offset=".67" stop-color="#fffdf2"/><stop offset=".69" stop-color="#ffedbc"/><stop offset="1" stop-color="#fff9df"/></linearGradient>
+<linearGradient id="lemon" x2="0.12" y2="1"><stop stop-color="#fff283"/><stop offset=".24" stop-color="#ffde39"/><stop offset=".71" stop-color="#ffcf1b"/><stop offset=".72" stop-color="#ffaf12"/><stop offset="1" stop-color="#ffcc2d"/></linearGradient>
+<!-- Custom characters, drawn as outlines -->
+<g id="bies" fill-rule="evenodd">
+<path d="M0 0H106V84H62L61 96H107L104 153Q104 177 81 177H59L51 146H70L72 125H58Q53 156 24 181L-5 156Q18 143 23 125H0V96H27L28 84H0ZM34 30V54H71V30ZM115 14H143V134H115ZM151-3H185V151Q185 177 164 177H125L117 144H151Z"/>
+<path transform="translate(205)" d="M0-2H192V29H114V39H178V113H193V144H178V156Q178 178 157 178H122L116 151H144V144H49V179H14V144H0V113H14V39H79V29H0ZM49 67V78H79V67ZM114 67V78H144V67ZM49 102V113H79V102ZM114 102V113H144V102Z"/>
+</g>
+<g id="zhi" fill-rule="evenodd">
+<path d="M-3 12H78V-3H118V12H197V43H118V52H177V151H197V182H-3V151H17V52H78V43H-3ZM54 77V86H140V77ZM54 110V119H140V110ZM54 142V151H140V142Z"/>
+<path transform="translate(214)" d="M9 16L36-6 68 25 42 49ZM-2 57H50V128L64 117 74 149 29 184 8 161 16 147V91H-2ZM70 1H190V28Q183 46 161 61Q174 67 203 68L190 99Q152 94 130 82Q112 95 69 101L55 72Q84 70 99 62Q83 50 74 39L96 31H70ZM108 31L130 46 148 31ZM111 96H148V105H192V132H148V142H201V170H148V187H111V170H60V142H111V132H72V105H111Z"/>
+</g>
+<path id="bang" d="M448-4H512L494 121H450ZM451 138H496V181H451Z"/>
+<g id="top"><use href="#bies"/></g><g id="bot"><use href="#zhi"/><use href="#bang"/></g>
+<g id="words"><use href="#top" x="57"/><g transform="translate(3 205) scale(1.21 1.12)"><use href="#bot"/></g></g>
+</defs>
+<g transform="translate(132 91) rotate(-6) skewX(-12)">
+ <g fill="#101933" stroke-width="29">
+ <use href="#words" x="-9" y="26"/><use href="#words" x="-4" y="14"/><use href="#words"/>
+ </g>
+ <use href="#words" y="14" stroke="#d74729" stroke-width="5" fill="#d74729"/>
+ <use href="#words" y="9" stroke-width="9" fill="#101933"/>
+ <use href="#top" x="57" fill="url(#cream)" stroke-width="3"/>
+ <g transform="translate(3 205) scale(1.21 1.12)">
+  <use href="#zhi" fill="url(#lemon)" stroke-width="3"/>
+  <use href="#bang" fill="#ff4e36" stroke-width="3"/>
+  <path d="M459 8h38l-2 11h-36Z" fill="#ffab7a" stroke="none"/>
+ </g>
+ <path d="M24 449Q369 415 645 446L590 459 614 473Q316 453 16 477L46 460Z" stroke-width="5" fill="#ff4534"/>
+ <g transform="translate(90 458) rotate(2)">
+ <path d="M0-24L448-23 475 32-16 29Z" fill="#111a33" stroke-width="7"/>
+ <text x="229" y="17" font-weight="1000" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-size="39" letter-spacing="2" text-anchor="middle" fill="#fffbee" stroke="#fffbee" stroke-width="1.5">CHINGLISH PANIC!</text>
+ </g>
+</g>
+<path d="M94 70L35 32 25 65 89 89ZM114 57L100 5 69 17 102 61Z" stroke-width="7" fill="#ffdd20"/>
+<path d="M59 127l-44-9 8 26 40-5Z" stroke-width="6" fill="#fffadf"/>
+<g transform="translate(605 39) rotate(7)">
+ <path d="M2 18Q82-13 146 1Q160 64 124 109L126 155 95 125Q36 141-14 122Z" fill="#101933" stroke-width="9"/>
+ <path d="M0 8Q75-13 145-3Q150 54 124 103L125 145 94 117Q36 132-19 113Z" fill="#fffdf0" stroke-width="7"/>
+ <text fill="#101933" stroke-width="1.2" font-size="32" font-weight="1000" font-family="Arial" text-anchor="middle" font-style="italic"><tspan x="66" y="40">You can</tspan><tspan x="60" y="78">you up!</tspan></text>
+ <path d="M-17 99L144 2M3 6L125 108" fill="none" stroke="#f63e27" stroke-width="9"/>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+# Local builds, test captures and publishing materials
+/build/
+/release/
+/studio/
+/steam/
+/promo/
+/tools/brand.py
+/tools/package.ps1
+/tools/trailer.py
+
+# Player data and embedded browser profiles
+[Ss]ave/
+[Ss]aves/
+[Ss]ave[Gg]ames/
+*.sav
+*.save
+*.save.json
+[Ss]ave.json
+[Ss]avegame.json
+WebView2/
+*.WebView2/
+User Data/
+Local Storage/
+IndexedDB/
+
+# Development environment and local configuration
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.codegraph/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.log
+*.tmp
+*.bak
+*.zip
+*.mp4
+*.webm
+*.mov
+*.exe
+*.dll
+*.pdb
+Thumbs.db
+Desktop.ini
+.DS_Store

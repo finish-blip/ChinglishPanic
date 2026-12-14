@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 900" stroke="#101933" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="#142244">
+<defs>
+ <linearGradient id="cap" x1=".44" y1="0" x2=".64" y2="1"><stop stop-color="#3769ad"/><stop offset=".42" stop-color="#21447c"/><stop offset="1" stop-color="#111b41"/></linearGradient>
+ <linearGradient id="red" x2=".22" y2="1"><stop stop-color="#ff6944"/><stop offset=".52" stop-color="#ff362f"/><stop offset="1" stop-color="#b51837"/></linearGradient>
+ <linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#fff383"/><stop offset=".5" stop-color="#ffce27"/><stop offset="1" stop-color="#ff8d1c"/></linearGradient>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle r="3" cx="5" cy="5" fill="#071332" stroke="none"/></pattern>
+ <g id="lens">
+ <circle r="114" fill="#181c3c"/>
+ <circle r="109" stroke="none" fill="url(#red)"/>
+ <circle r="91" fill="#fff9df" stroke-width="6"/>
+ <path d="M-99 2a99 99 0 0 1 88-101m28 1 10 2" fill="none" stroke="#ffba86" stroke-width="7"/>
+ <path d="M-84 25Q-48 83 38 70A87 87 0 0 1-84 25" fill="#ffdbaa" stroke="none"/>
+ <path d="M-81-32L-22-83Q-64-77-81-32M-86-5L-4-86 20-84-85 20Z" fill="white" stroke="none"/>
+ </g>
+ <g id="eye" stroke="none">
+ <ellipse ry="48" rx="32" fill="#101933"/>
+ <path d="M-18 17Q-3 28 19 13C18 42-16 52-18 17" fill="#304c87"/>
+ <ellipse rx="11" ry="14" cx="-9" cy="-22" fill="white"/><circle r="6" cx="12" cy="18" fill="#a4dcfa"/>
+ </g>
+ <g id="blush" stroke="none">
+ <ellipse rx="42" ry="20" fill="#ffa48a"/>
+ <path d="M-19-9l-9 14m28-16-10 18m30-16L8 9" stroke="#ef624c" stroke-width="5"/>
+ </g>
+</defs>
+<!-- tail, neckerchief, jacket -->
+<path d="M481 716Q751 699 945 552Q892 666 803 725L938 724Q672 863 478 861Z" fill="url(#cap)"/>
+<path d="M567 526C724 426 739 389 861 440L926 430 883 501 933 559C725 503 780 745 516 613Z" fill="url(#red)"/>
+<path d="M569 547Q804 520 904 685L788 655 793 730Q736 654 576 658Z" fill="#ef302e"/>
+<path d="M695 599Q796 615 826 649L747 632 759 671Z" fill="#b92039" stroke="none"/>
+<path d="M705 492Q791 432 863 471" fill="none" stroke="#ffab40" stroke-width="13"/>
+<path d="M306 483Q175 596 189 843L641 871Q682 653 545 478" fill="url(#cap)"/>
+<path d="M286 558Q194 659 228 833L518 861Q533 667 465 577" fill="#fff5d7"/>
+<path d="M225 781Q241 663 270 654Q409 699 490 643L465 594 278 591Z" fill="#edaf73" stroke="none"/>
+<path d="M229 526Q344 577 577 477Q617 495 593 553Q643 601 586 625Q379 705 226 604Q195 584 229 526Z" fill="url(#red)"/>
+<path d="M226 556Q320 628 523 568Q449 618 342 613" fill="none" stroke="#ad1b35" stroke-width="9"/>
+<path d="M267 609Q335 643 457 619" fill="none" stroke="#ff9b52" stroke-width="8"/>
+<path d="M546 540Q618 494 657 555L614 615Q543 639 546 540Z" fill="#ff442e"/>
+<!-- headphones and head -->
+<g transform="rotate(-9 394 364)">
+<path d="M151 319C104-9 651-22 648 318L598 308C578 47 213 77 188 310Z" fill="#ffba24"/>
+<path d="M167 288C143 12 635 4 624 288L573 240 207 300Z" fill="#344368"/>
+<path d="M202 168Q260 81 383 81" stroke="#fff5b0" stroke-width="12" fill="none"/>
+<rect x="103" y="254" width="124" height="185" rx="58" fill="url(#gold)"/>
+<path d="M189 270C202 189 276 132 363 126Q326 91 287 81Q349 62 404 99Q390 51 434 19Q422 61 459 92Q505 66 546 90Q503 101 494 127C629 138 682 288 624 410L674 397Q662 445 610 468L648 474C622 531 530 566 425 573C241 587 121 474 161 348Z" fill="url(#cap)"/>
+<path d="M222 246Q261 154 385 143L346 101 418 128 424 70 444 114Q471 113 471 113C567 151 609 177 625 250Q579 180 490 174Q379 156 283 212" fill="#5288cc" stroke="none"/>
+<path d="M301 189Q330 169 364 169M275 207l6-5" stroke="#9dddf3" stroke-width="10" fill="none"/>
+<path d="M460 180Q643 221 596 381L489 308Z" fill="url(#dots)" opacity=".32" stroke="none"/>
+<path d="M177 333Q221 200 337 317Q419 205 501 251Q550 275 559 376L617 371Q614 405 583 427L629 429Q604 472 573 480L597 490Q539 555 411 564C252 573 114 470 177 333" fill="#fff6dc" stroke-width="6"/>
+<path d="M222 501Q347 564 486 504Q571 474 598 425L578 449 605 451 546 499 567 492Q439 609 243 520Z" fill="#ffc17f" stroke="none"/>
+<path d="M413 546Q496 531 519 509" stroke="#ffdfac" stroke-width="10" fill="none"/>
+<!-- bright vermilion spectacles -->
+<path d="M470 323L598 306" stroke-width="35"/><path d="M470 323L598 306" stroke="#f84131" stroke-width="17"/>
+<path d="M268 352Q323 311 373 349" fill="none" stroke-width="33"/><path d="M268 352Q323 311 373 349" fill="none" stroke="#ff4a2f" stroke-width="17"/>
+<use href="#lens" transform="translate(214 340) scale(.843 .9)"/>
+<use href="#lens" transform="translate(433 345)"/>
+<use href="#eye" transform="translate(230 350) scale(.95) rotate(7)"/>
+<use href="#eye" transform="translate(407 354) rotate(9)"/>
+<path d="M178 269Q219 276 270 309Q221 304 184 289ZM377 303Q427 270 478 265L457 285Q416 289 377 303Z" stroke-width="7" fill="#131930"/>
+<use href="#blush" transform="translate(211 455) scale(.78)"/>
+<use href="#blush" transform="translate(460 466)"/>
+<!-- beak -->
+<path d="M253 413Q274 471 314 497Q351 503 390 420L342 391Z" fill="#ff9422" stroke-width="9"/>
+<path d="M268 419Q304 475 318 475Q347 476 374 416" stroke-width="6" fill="#701f38"/>
+<path d="M295 450Q329 428 350 453Q321 493 295 450" fill="#ff7162" stroke-width="4"/>
+<path d="M243 413Q278 374 307 372Q337 369 393 415Q316 433 243 413Z" fill="url(#gold)" stroke-width="9"/>
+<path d="M280 399l22-12" stroke="#fff8af" stroke-width="7"/>
+<path d="M401 402q-15 6-10 20" fill="none" stroke-width="6"/>
+<!-- headphone earcup -->
+<rect x="565" y="251" width="137" height="217" rx="66" fill="#20355e" transform="rotate(-6 630 360)"/>
+<rect x="595" y="261" width="125" height="201" rx="62" fill="url(#gold)" transform="rotate(-6 630 360)"/>
+<rect x="623" y="291" width="83" height="141" rx="42" fill="#f98416" stroke-width="6" transform="rotate(-6 630 360)"/>
+<path d="M658 320l14 26 24 1-16 22 7 28-23-14-19 14 3-29-16-19 19-4Z" fill="#fff6c2" stroke-width="5"/>
+<path d="M609 316q3-24 29-37" fill="none" stroke="#fff9c3" stroke-width="9"/>
+</g>
+<!-- long studio pencil -->
+<g transform="translate(679 495) rotate(24)">
+ <path d="M-47 195v-514a47 32 0 0 1 94 0v514l-47 117Z" fill="#fff1bf"/>
+ <path d="M-47 195V-226H47V195L17 172-9 193-26 175Z" fill="#ff4834" stroke-width="7"/>
+ <path d="M15 168V-222H43V186Z" fill="#bb1836" stroke="none"/>
+ <path d="M-26 140V-186" stroke="#ffb864" stroke-width="10"/>
+ <path d="M-46-286v-39q2-26 47-26t45 26v39" fill="#ff827a"/>
+ <path d="M-33-318q1-15 17-15" fill="none" stroke="#ffd3ac" stroke-width="7"/>
+ <rect x="-50" y="-288" width="100" height="70" rx="9" fill="url(#gold)"/>
+ <path d="M-48-266H48M-48-249H48" stroke-width="5"/>
+ <path d="M0 309l-21-52h42Z" fill="#172346" stroke-width="4"/>
+ <path d="M20 188L4 252l12 1 24-56Z" fill="#f2b979" stroke="none"/>
+</g>
+<!-- wing clasp -->
+<path d="M598 592Q581 548 606 541Q574 503 613 488Q588 447 641 447L713 451Q785 453 764 556Q753 630 696 660Q655 683 612 653Q597 634 598 592Z" fill="url(#cap)"/>
+<path d="M613 489l56 12M607 543l46 9M599 594Q624 617 650 611" fill="none" stroke-width="8"/>
+<path d="M625 467q34-7 69 2M618 513l19 4M618 565l12 3" fill="none" stroke="#6595d6" stroke-width="11"/>
+<path d="M731 475Q753 613 631 636Q748 669 758 513Z" fill="#0b1635" stroke="none"/>
+<!-- near wing resting on the mixing desk -->
+<path d="M200 637Q242 608 305 664Q346 667 390 721Q431 781 368 777Q351 808 312 795Q281 828 216 798Q99 780 133 709Q150 664 200 637" fill="url(#cap)"/>
+<path d="M366 778l-34-45M312 793l-28-46" fill="none"/>
+<path d="M181 683Q210 633 278 668M300 697l17 11" fill="none" stroke="#527fc0" stroke-width="15"/>
+</svg>

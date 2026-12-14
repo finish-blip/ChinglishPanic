@@ -1,0 +1,80 @@
+/* Live grading desk */
+.home .classic{font-size:24px;padding:10px 19px 14px;border-radius:16px}
+.writing header{gap:16px}
+.writing header h1{font-size:28px;padding:14px 20px}
+.inkTabs{display:flex;align-items:stretch;background:var(--ink);border:5px solid var(--ink);border-radius:17px;overflow:hidden;gap:3px}
+.inkTabs button{font-size:25px;padding:13px 19px;background:var(--paper);border:0}
+.inkTabs button:hover{background:#ffe998}
+.inkTabs [aria-pressed=true]{background:var(--yellow);box-shadow:inset 0 -6px #ef9b19}
+.archiveBtn,.flip,.examDesk footer .btn{font-size:24px;border-width:4px;padding:14px 21px 17px;gap:9px}
+.inkTeacher{position:absolute;bottom:-7px;right:-35px;width:644px;height:613px}
+.inkTeacher .hero{width:100%;right:0}
+.inkStamp{animation:pop .24s ease-out}
+.speech{position:absolute;top:154px;right:42px;width:471px;padding:38px 26px 25px;background:white;border:6px solid var(--ink);border-radius:28px;box-shadow:0 7px var(--ink);rotate:1.5deg;animation:pop .2s ease-out}
+.speech b{position:absolute;top:-29px;left:27px;rotate:-4deg;padding:6px 20px;background:var(--red);border:4px solid var(--ink);color:white;border-radius:12px;font-size:25px}
+.speech:after{content:'';position:absolute;bottom:-28px;left:60%;width:36px;height:36px;rotate:45deg;background:white;border:solid var(--ink);border-width:0 6px 6px 0}
+.speech p{font-size:27px;line-height:1.38;overflow-wrap:anywhere;max-height:224px;overflow:auto}
+.longSpeech p{font-size:23px;line-height:1.32}
+.examDesk,.wall,.verdict{position:absolute;top:137px;left:48px;bottom:54px;width:977px;padding:27px 36px 32px;background:var(--paper);border:6px solid var(--ink);border-radius:23px;box-shadow:0 9px var(--ink),inset 0 -9px #efd5a9;display:flex;flex-direction:column;gap:17px}
+.paperTop,.reportHead,.paperLabel,.proof,.roomChoice,.archiveRow{display:flex;align-items:center;gap:15px}
+.paperTop{height:59px;flex-shrink:0}
+.paperTop b,.reportHead>span{font-size:24px;background:var(--ink);padding:11px 17px;color:#fff7dd;border-radius:11px;white-space:nowrap}
+.inkSelect{font:700 23px 'Microsoft YaHei',sans-serif;color:#152246;background:white;max-width:317px;padding:9px 12px;border-radius:10px;border:3px solid #172449;cursor:pointer}
+.flip{font-size:22px;padding:10px 16px 12px}
+.original{font-size:37px;line-height:1.38;font-weight:900;padding:22px 0 22px;flex:none}
+.passage .original{font-size:24px;line-height:1.49;font-weight:700;padding:0;max-height:260px;overflow:auto}
+.paperLabel{font-size:22px;color:#354663;justify-content:space-between}
+.paperLabel b{color:#bc2a25;font-weight:900}
+#translation{display:block;resize:none;flex:1;min-height:68px;user-select:text;background:repeating-linear-gradient(white 0 42px,#cddfea 42px 44px) content-box,white;caret-color:#e8342b;color:#102857;border:4px solid #243050;font:600 31px/44px Arial,"Microsoft YaHei";padding:11px 17px;outline:0;border-radius:12px}
+#translation:focus{border-color:#156ba0;box-shadow:0 0 0 4px #62c8f04a}
+#translation::placeholder{color:#93a6bc}
+#handIn:disabled{filter:grayscale(.5);opacity:.68}
+.examDesk footer{justify-content:space-between;gap:14px;margin-top:auto;flex-shrink:0}
+.draftState{font-size:22px;color:#506078}
+.examDesk footer .primary{font-size:27px;min-width:212px}
+.reportHead{gap:20px}
+.reportHead b,.reportHead i{padding:10px 14px;font:900 25px 'Microsoft YaHei';border-radius:11px;background:#b1f1df}
+.reportHead i{background:var(--yellow);margin-left:auto}
+.reportHead small{color:#00745c}
+.markedBody,.wall,.votes{overflow:auto;scrollbar-color:#758ba7 transparent;scrollbar-gutter:stable;overscroll-behavior:contain}
+.markedBody{flex:1;min-height:0;user-select:text;overflow-wrap:anywhere;padding-right:15px}
+.proof{justify-content:space-between;font-size:26px}
+.proof strong{font-size:25px;border:4px double #d72d25;color:#c4241e;rotate:-3deg;padding:3px 11px;white-space:nowrap;margin:6px 4px 7px}
+.myLine,.exampleLine{font:700 28px/1.36 Arial,"Microsoft YaHei";padding:12px 0 17px;white-space:pre-wrap}
+.myLine mark{background:#ffe5aa;color:#9f1717;text-decoration:underline wavy #e3342c;text-underline-offset:6px}
+.ticks{display:flex;gap:8px;flex-wrap:wrap}
+.ticks span{background:#e1e6ee;color:#3b4b69;font-size:20px;padding:5px 11px;border-radius:6px}
+.ticks .seen{background:#b9f1db;color:#055b48}
+.redNote,.recap{font-size:24px;line-height:1.45;padding:12px 0;color:#ab2722}
+.recap{font-size:22px;color:#333e60;border-top:2px dashed #c0998e}
+.example{display:block;color:#006854;font-size:22px;border-top:2px dashed #83b4ab;padding-top:12px}
+.exampleLine{font-size:25px;color:#084c48;padding-top:5px}
+.marginLine{display:flex;align-items:flex-start;gap:12px;margin-top:19px;font:bold 23px/1.36 Arial,"Microsoft YaHei"}
+.marginLine b{background:var(--yellow);min-width:42px;text-align:center;border-radius:6px}
+.marginLine em{display:block;color:#a62c1b;font:700 22px/1.4 "Microsoft YaHei";margin-top:5px}
+.roomChoice{justify-content:center;flex:1}
+#roomTopic{border:3px solid var(--ink);border-radius:12px;padding:15px 20px;height:165px;resize:none;user-select:text;font:700 32px/1.35 "Microsoft YaHei";color:var(--ink)}
+.original{overflow-wrap:anywhere}
+.roomChoice button{width:145px}
+.blind{position:absolute;width:810px;top:208px;left:395px;text-align:center;padding:58px}
+.blind h2,.verdict h2{font-size:45px}
+.seal{margin:42px auto;rotate:-7deg;border:9px double #ba291d;color:#ba291d;width:max-content;padding:9px 29px;font:bold 46px Arial}
+.blind p{margin:40px 0}
+.wall,.verdict{width:1370px;left:115px;gap:17px;padding:35px 48px}
+.wallbar{font-size:26px;padding-bottom:13px;border-bottom:3px dashed #a4adbd}
+.archiveRow{background:white;border:3px solid var(--ink);border-radius:8px;padding:18px;text-align:left;flex:none;font-size:23px;overflow-wrap:anywhere}
+.archiveRow:hover,.votes button:not(:disabled):hover{background:#fff2aa}
+.archiveRow span:first-child{color:#b02628;flex:none;width:182px}
+.archiveRow b{margin-left:auto;white-space:nowrap}
+.archiveRow b svg{color:#e1820f}
+.verdict{text-align:center}
+.votes{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.votes button{display:flex;align-items:center;gap:20px;font-size:24px;padding:15px 22px;background:white;border:4px solid var(--ink);border-radius:9px;min-height:88px}
+.votes b,.votes i{flex:none}
+.votes i{margin-left:auto;color:#a52318;font-style:normal}
+.votes span{overflow-wrap:anywhere;max-height:78px;overflow:auto;text-align:left}
+.votes button.champ{background:var(--yellow)}
+.votes button:disabled{cursor:default}
+.play .talk p{overflow-wrap:anywhere}
+.play .talk.bite{font-size:23px}
+.landing #callout{font-size:23px;max-width:1030px}

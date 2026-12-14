@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+<linearGradient id="sky" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#090f39"/><stop offset=".37" stop-color="#262e86"/><stop offset=".73" stop-color="#8855c2"/><stop offset="1" stop-color="#ef8bae"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffdf8a" stop-opacity=".72"/><stop offset="1" stop-color="#ffae8a" stop-opacity="0"/></radialGradient>
+<pattern id="stars" width="291" height="198" patternUnits="userSpaceOnUse"><path fill="#fffbcf" d="M49 18l4 16 10 2-10 3-4 16-3-16-10-3 10-2Z"/><circle cx="198" cy="145" r="2" fill="#ccbaff"/><circle cx="147" cy="80" r="3" fill="#fff"/><circle cx="260" cy="28" r="2.4" fill="#7bc6f1"/><circle cx="71" cy="187" r="2" fill="#fff7d3"/></pattern>
+<pattern id="window" width="64" height="81" patternUnits="userSpaceOnUse"><path d="M5 4h10v15H5ZM26 4h10v15H26ZM47 28h10v15H47ZM26 54h10v15H26ZM5 54h10v15H5Z" fill="#7886ff"/><path d="M26 28h10v15H26ZM5 28h10v15H5ZM47 54h10v15H47Z" fill="#ffcd72"/></pattern>
+<path id="town" d="M0 0V-83H33V-173H68V-189H77V-222H82V-189H121V-38H155V-128H198V-314H225V-355H233V-314H256V-198H287V-170H309V-78H380V-218H414V-227H434V-218H500V-83H529V-18H589V-301L666-337V-228H715V-133H764V-253H795V-263H825V-253H842V0Z"/>
+<g id="tower">
+<path d="M-51 0L-18-235H18L51 0H33L0-192-33 0ZM-9-208V-367H9V-208ZM-3-380V-484H3V-380Z"/>
+<ellipse cy="-224" rx="54" ry="44"/><ellipse cy="-367" rx="34" ry="29"/>
+<path d="M-48-208H48M-55-228H55M-31-367H31M0-477V-467" stroke="#ff8cab" stroke-width="6"/>
+<circle cy="-488" r="6" fill="#ffdc6e"/>
+</g>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1334" cy="281" r="302" fill="url(#glow)"/><circle cx="1334" cy="281" r="95" fill="#fff2ab"/>
+<path d="M1155 229Q1165 200 1196 216Q1236 163 1256 215Q1287 208 1316 226L1137 234Z" fill="#aba3fa"/>
+<rect width="1600" height="710" fill="url(#stars)"/>
+<path d="M500 200L703 119 531 196ZM1440 387l148-56-113 52Z" fill="#a6ddff"/>
+<g transform="translate(0 900)" fill="#3a398c"><use href="#town" transform="scale(.93 1.44)"/><use href="#town" transform="translate(1600) scale(-1.17 1.31)"/><use href="#tower" x="1328" y="-132"/></g>
+<g transform="translate(0 903)" fill="#141f58"><use href="#town"/><use href="#town" transform="translate(1600) scale(-1 .86)"/><use href="#tower" transform="translate(337 -84) scale(1.17)"/></g>
+<g transform="translate(0 900)" fill="url(#window)" opacity=".56"><use href="#town"/><use href="#town" transform="translate(1600) scale(-1 .86)"/></g>
+</svg>
